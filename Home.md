@@ -6,3 +6,4 @@ The content is listed as follows:
 1. [Introduction](https://github.com/FilipsFedotovs/ANNDEA/wiki/1.-Introduction)
 2. [Experimental Setup](https://github.com/FilipsFedotovs/ANNDEA/wiki/2.-Experimental-Setup)
 3. [Data Model](https://github.com/FilipsFedotovs/ANNDEA/wiki/3.-Data-Model)
+4. [Package Structure](https://github.com/FilipsFedotovs/ANNDEA/wiki/4.-Package-Structure)
