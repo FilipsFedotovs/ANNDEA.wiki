@@ -12,4 +12,6 @@ Physics Research A, vol. 559, pp. 103-105, 2006.
 
 **[5]** The SND@LHC Collaboration, "SND@LHC: The Scattering and Neutrino Detector at the LHC", 2022. Available at https://arxiv.org/abs/2210.02784
 
+**[6]** Gage DeZoort, Savannah Thais and Javier Duarte et al., "Charged particle tracking via edge-classifying interaction networks", 2021. Available at https://arxiv.org/pdf/2103.16701.pdf
+
 
