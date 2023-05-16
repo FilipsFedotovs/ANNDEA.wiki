@@ -8,4 +8,4 @@ The content is listed as follows:
 3. [Data Model](https://github.com/FilipsFedotovs/ANNDEA/wiki/3.-Data-Model)
 4. [Package Structure](https://github.com/FilipsFedotovs/ANNDEA/wiki/4.-Package-Structure)
 5. [Tracking](https://github.com/FilipsFedotovs/ANNDEA/wiki/5.-Tracking-(xTr))
-6. [Tracking](https://github.com/FilipsFedotovs/ANNDEA/wiki/5.-Tracking-(xTr))
+6. [Track-Segment merging](https://github.com/FilipsFedotovs/ANNDEA/wiki/6.-Track-Segment-merging-(xUTr))
