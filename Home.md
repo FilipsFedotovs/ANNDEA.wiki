@@ -10,3 +10,4 @@ The content is listed as follows:
 5. [Tracking](https://github.com/FilipsFedotovs/ANNDEA/wiki/5.-Tracking-(xTr))
 6. [Track-Segment merging](https://github.com/FilipsFedotovs/ANNDEA/wiki/6.-Track-Segment-merging-(xUTr))
 7. [Track Classification](https://github.com/FilipsFedotovs/ANNDEA/wiki/7.-Track-Classification-(xCTr))
+8. [Vertex reconstruction](https://github.com/FilipsFedotovs/ANNDEA/wiki/8.-Vertex-Reconstruction-(xVx))
