@@ -1,6 +1,6 @@
-## Reconstruction Procedure
+## 8.1 Reconstruction Procedure
 
-### 8.1 Overview
+### 8.1.1 Overview
 
 In simple terms reconstruction process can be described as follows:
 
